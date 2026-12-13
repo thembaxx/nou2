@@ -40,14 +40,14 @@
     "tailwind-merge": "^3.7.3",
     "three": "^0.187.0",
     "ws": "8.23.2",
-    "zod": "^4.0.0"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
-    "@types/react-dom": "^19.2.0",
+    "@types/react-dom": "^19.3.0",
     "@types/three": "^0.187.0",
     "@types/ws": "8.18.2",
     "dotenv": "18.0.10",
@@ -55,7 +55,7 @@
     "oxlint": "^1.97.0",
     "prisma": "7.10.1",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.16",
     "typescript": "7.0.2",
     "vitest": "^5.1.2"
   },
@@ -65,7 +65,8 @@
   "packageManager": "pnpm@10.18.0",
   "pnpm": {
     "overrides": {
-      "deepmerge-ts": "8.0.0"
+      "deepmerge-ts": "8.0.0",
+      "@prisma/config>effect": "^3.22.1"
     }
   }
 }
